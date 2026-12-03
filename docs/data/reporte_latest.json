@@ -1,80 +1,32 @@
 {
- "fecha": "02-12-2026",
- "edicion": "44614",
- "total_publicaciones": 53,
- "georreferenciadas": 42,
+ "fecha": "03-12-2026",
+ "edicion": "44615",
+ "total_publicaciones": 34,
+ "georreferenciadas": 31,
  "por_tipo": {
-  "manifestacion": 21,
-  "mensura": 6,
-  "pedimento": 15
+  "manifestacion": 14,
+  "mensura": 3,
+  "pedimento": 14
  },
  "sin_georreferenciar": [
   {
-   "cve": "2911498",
-   "tipo": "mensura",
-   "archivo": "gm_mensura_2911498.pdf",
+   "cve": "2911796",
+   "tipo": "manifestacion",
+   "archivo": "gm_manifestacion_2911796.pdf",
+   "motivo": "rectificacion_sin_geometria"
+  },
+  {
+   "cve": "2911852",
+   "tipo": "manifestacion",
+   "archivo": "gm_manifestacion_2911852.pdf",
    "motivo": "parseo_incompleto"
   },
   {
-   "cve": "2911499",
+   "cve": "2911807",
    "tipo": "mensura",
-   "archivo": "gm_mensura_2911499.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2911500",
-   "tipo": "mensura",
-   "archivo": "gm_mensura_2911500.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2911487",
-   "tipo": "mensura",
-   "archivo": "gm_mensura_2911487.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2911488",
-   "tipo": "mensura",
-   "archivo": "gm_mensura_2911488.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2911489",
-   "tipo": "mensura",
-   "archivo": "gm_mensura_2911489.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2911490",
-   "tipo": "mensura",
-   "archivo": "gm_mensura_2911490.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2911491",
-   "tipo": "mensura",
-   "archivo": "gm_mensura_2911491.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2911492",
-   "tipo": "mensura",
-   "archivo": "gm_mensura_2911492.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2911504",
-   "tipo": "mensura",
-   "archivo": "gm_mensura_2911504.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2911608",
-   "tipo": "mensura",
-   "archivo": "gm_mensura_2911608.pdf",
+   "archivo": "gm_mensura_2911807.pdf",
    "motivo": "parseo_incompleto"
   }
  ],
- "historico_total_acumulado": 116491
+ "historico_total_acumulado": 116522
 }
