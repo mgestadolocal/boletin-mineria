@@ -1,68 +1,38 @@
 {
- "fecha": "16-12-2026",
- "edicion": "44625",
- "total_publicaciones": 75,
- "georreferenciadas": 66,
+ "fecha": "17-12-2026",
+ "edicion": "44626",
+ "total_publicaciones": 44,
+ "georreferenciadas": 40,
  "por_tipo": {
-  "manifestacion": 38,
-  "mensura": 8,
-  "pedimento": 20
+  "manifestacion": 29,
+  "mensura": 1,
+  "pedimento": 10
  },
  "sin_georreferenciar": [
   {
-   "cve": "2919592",
-   "tipo": "manifestacion",
-   "archivo": "gm_manifestacion_2919592.pdf",
-   "motivo": "rectificacion_sin_geometria"
-  },
-  {
-   "cve": "2918053",
+   "cve": "2918489",
    "tipo": "mensura",
-   "archivo": "gm_mensura_2918053.pdf",
+   "archivo": "gm_mensura_2918489.pdf",
    "motivo": "parseo_incompleto"
   },
   {
-   "cve": "2918043",
+   "cve": "2918265",
    "tipo": "mensura",
-   "archivo": "gm_mensura_2918043.pdf",
+   "archivo": "gm_mensura_2918265.pdf",
    "motivo": "parseo_incompleto"
   },
   {
-   "cve": "2918058",
+   "cve": "2918306",
    "tipo": "mensura",
-   "archivo": "gm_mensura_2918058.pdf",
+   "archivo": "gm_mensura_2918306.pdf",
    "motivo": "parseo_incompleto"
   },
   {
-   "cve": "2917937",
+   "cve": "2918583",
    "tipo": "mensura",
-   "archivo": "gm_mensura_2917937.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2917938",
-   "tipo": "mensura",
-   "archivo": "gm_mensura_2917938.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2917939",
-   "tipo": "mensura",
-   "archivo": "gm_mensura_2917939.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2918115",
-   "tipo": "pedimento",
-   "archivo": "gm_pedimento_2918115.pdf",
-   "motivo": "parseo_incompleto"
-  },
-  {
-   "cve": "2919590",
-   "tipo": "pedimento",
-   "archivo": "gm_pedimento_2919590.pdf",
+   "archivo": "gm_mensura_2918583.pdf",
    "motivo": "parseo_incompleto"
   }
  ],
- "historico_total_acumulado": 116675
+ "historico_total_acumulado": 116715
 }

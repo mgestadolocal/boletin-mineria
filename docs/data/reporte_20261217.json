@@ -1,0 +1,38 @@
+{
+ "fecha": "17-12-2026",
+ "edicion": "44626",
+ "total_publicaciones": 44,
+ "georreferenciadas": 40,
+ "por_tipo": {
+  "manifestacion": 29,
+  "mensura": 1,
+  "pedimento": 10
+ },
+ "sin_georreferenciar": [
+  {
+   "cve": "2918489",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2918489.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2918265",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2918265.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2918306",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2918306.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2918583",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2918583.pdf",
+   "motivo": "parseo_incompleto"
+  }
+ ],
+ "historico_total_acumulado": 116715
+}
