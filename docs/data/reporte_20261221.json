@@ -1,0 +1,98 @@
+{
+ "fecha": "21-12-2026",
+ "edicion": "44629",
+ "total_publicaciones": 217,
+ "georreferenciadas": 203,
+ "por_tipo": {
+  "manifestacion": 114,
+  "mensura": 44,
+  "pedimento": 45
+ },
+ "sin_georreferenciar": [
+  {
+   "cve": "2919330",
+   "tipo": "manifestacion",
+   "archivo": "gm_manifestacion_2919330.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2919284",
+   "tipo": "manifestacion",
+   "archivo": "gm_manifestacion_2919284.pdf",
+   "motivo": "rectificacion_sin_geometria"
+  },
+  {
+   "cve": "2919285",
+   "tipo": "manifestacion",
+   "archivo": "gm_manifestacion_2919285.pdf",
+   "motivo": "rectificacion_sin_geometria"
+  },
+  {
+   "cve": "2919041",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2919041.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2920302",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2920302.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2919367",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2919367.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2919998",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2919998.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2919546",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2919546.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2919320",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2919320.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2919321",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2919321.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2919116",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2919116.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2919039",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2919039.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2919919",
+   "tipo": "pedimento",
+   "archivo": "gm_pedimento_2919919.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2919352",
+   "tipo": "pedimento",
+   "archivo": "gm_pedimento_2919352.pdf",
+   "motivo": "parseo_incompleto"
+  }
+ ],
+ "historico_total_acumulado": 116918
+}
