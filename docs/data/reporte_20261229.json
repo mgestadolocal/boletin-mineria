@@ -1,0 +1,56 @@
+{
+ "fecha": "29-12-2026",
+ "edicion": "44635",
+ "total_publicaciones": 71,
+ "georreferenciadas": 64,
+ "por_tipo": {
+  "manifestacion": 38,
+  "mensura": 14,
+  "pedimento": 12
+ },
+ "sin_georreferenciar": [
+  {
+   "cve": "2922712",
+   "tipo": "manifestacion",
+   "archivo": "gm_manifestacion_2922712.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2922713",
+   "tipo": "manifestacion",
+   "archivo": "gm_manifestacion_2922713.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2922913",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2922913.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2922914",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2922914.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2922891",
+   "tipo": "pedimento",
+   "archivo": "gm_pedimento_2922891.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2922898",
+   "tipo": "pedimento",
+   "archivo": "gm_pedimento_2922898.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2922899",
+   "tipo": "pedimento",
+   "archivo": "gm_pedimento_2922899.pdf",
+   "motivo": "parseo_incompleto"
+  }
+ ],
+ "historico_total_acumulado": 117196
+}
