@@ -1,0 +1,50 @@
+{
+ "fecha": "30-12-2026",
+ "edicion": "44636",
+ "total_publicaciones": 232,
+ "georreferenciadas": 226,
+ "por_tipo": {
+  "manifestacion": 11,
+  "mensura": 22,
+  "pedimento": 193
+ },
+ "sin_georreferenciar": [
+  {
+   "cve": "2924141",
+   "tipo": "manifestacion",
+   "archivo": "gm_manifestacion_2924141.pdf",
+   "motivo": "rectificacion_sin_geometria"
+  },
+  {
+   "cve": "2923651",
+   "tipo": "manifestacion",
+   "archivo": "gm_manifestacion_2923651.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2923622",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2923622.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2923419",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2923419.pdf",
+   "motivo": "geometria invalida o area cero"
+  },
+  {
+   "cve": "2923808",
+   "tipo": "mensura",
+   "archivo": "gm_mensura_2923808.pdf",
+   "motivo": "parseo_incompleto"
+  },
+  {
+   "cve": "2923953",
+   "tipo": "pedimento",
+   "archivo": "gm_pedimento_2923953.pdf",
+   "motivo": "parseo_incompleto"
+  }
+ ],
+ "historico_total_acumulado": 117422
+}
