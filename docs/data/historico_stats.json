@@ -1,12 +1,12 @@
 {
- "total": 117422,
+ "total": 117486,
  "por_tipo": {
-  "manifestacion": 2608,
-  "mensura": 1273,
-  "pedimento": 9390,
+  "manifestacion": 2640,
+  "mensura": 1281,
+  "pedimento": 9414,
   "sentencia_exploracion": 33813,
   "sentencia_explotacion": 70338
  },
  "fecha_desde": "01-01-1830",
- "fecha_hasta": "30-12-2026"
+ "fecha_hasta": "31-12-2026"
 }
